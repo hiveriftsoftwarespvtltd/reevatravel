@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Reevah Trails - Premium luxury travel, spiritual journeys, wellness retreats, destination weddings in Uttarakhand. Where journeys become celebrations.">
+    <meta property="og:title" content="Reevah Trails | Journeys Through the Soul of Uttarakhand">
+    <meta property="og:description"
+        content="Curated luxury travel experiences - Char Dham Yatra, Wellness Retreats, Adventure, and Destination Weddings in Devbhoomi.">
+    <title>Reevah Trails | Luxury Travel & Destination Weddings in Uttarakhand</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" href="asset/kedarnath.jpg" as="image">
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-inner">
+            <div class="loader-logo">REEVAH TRAILS</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <!-- ===== STICKY HEADER ===== -->
+    <header class="main-header" id="mainHeader">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a class="logo-area" href="#home" onclick="navigateToTab('home'); return false;"
+                aria-label="Reevah Trails Home">
+                <div class="brand-text">
+                    <span class="brand-title"><strong>REEVAH TRAILS</strong></span>
+                    <span class="brand-tagline">Journeys through the Soul of Uttarakhand</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="navigation-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active"
+                            onclick="navigateToTab('home');     return false;">Home</a></li>
+                    <li><a href="#about" class="nav-link" onclick="navigateToTab('about');    return false;">About</a>
+                    </li>
+                    <li><a href="#services" class="nav-link"
+                            onclick="navigateToTab('services'); return false;">Services</a></li>
+                    <li><a href="#gallery" class="nav-link"
+                            onclick="navigateToTab('gallery');  return false;">Gallery</a></li>
+                    <li><a href="#packages" class="nav-link"
+                            onclick="navigateToTab('packages'); return false;">Packages</a></li>
+                    <li><a href="#contact" class="nav-link"
+                            onclick="navigateToTab('contact');  return false;">Contact</a></li>
+                    <li class="mobile-only-cta"><button class="btn btn-gold btn-block"
+                            onclick="openEnquiryModal(); return false;">Enquire Now</button></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="tel:+919058877962" class="nav-phone-link"><i class="fa-solid fa-phone"></i> +91 90588 77962</a>
+                <button class="btn btn-gold-outline btn-nav-cta" onclick="openEnquiryModal()">Enquire Now</button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="app-main">
+
+        <!-- ============================
+         HOME PAGE
+    ============================= -->
+        <section id="home" class="tab-content active">
+
+            <!-- VIDEO HERO SECTION -->
+            <div class="video-hero" id="videoHero">
+
+                <!-- YouTube iframe container (background) -->
+                <div class="vh-video-wrap" id="vhVideoWrap">
+                    <div id="ytPlayer"></div>
+                </div>
+
+                <!-- Dark gradient overlay -->
+                <div class="vh-overlay"></div>
+
+                <!-- Content slides (text only, overlaid on video) -->
+                <div class="vh-slides" id="vhSlides" aria-live="polite">
+
+                    <!-- Slide 1: The Beauty of Rishikesh (125GJWgMZWo) -->
+                    <div class="vh-slide active" id="vs0">
+                        <div class="vh-slide-inner">
+                            <span class="vh-eyebrow"><i class="fa-solid fa-mountain-sun"></i> Rishikesh - Ganga River,
+                                Temples &amp; Hills</span>
+                            <h1 class="vh-title">The Beauty of<br><em>Rishikesh from Above</em></h1>
+                            <p class="vh-desc">Discover Rishikesh like never before — serene Ganga River, ancient
+                                temples, and breathtaking Himalayan hills captured in one soul-stirring aerial journey.
+                            </p>
+                            <div class="hero-trust-badges">
+                                <span class="badge-item"><i class="fa-solid fa-star"></i> 4.9 Google Rating</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-users"></i> 1000+ Guests</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-award"></i> 10+ Years</span>
+                            </div>
+                            <div class="vh-actions">
+                                <button class="btn btn-primary-hero" onclick="navigateToTab('packages')">Explore
+                                    Journeys</button>
+                                <button class="btn btn-ghost-hero" onclick="navigateToTab('contact')">Plan Your
+                                    Trip</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: Divine Evening Aarti at Parmarth Niketan (sGwyVuROTLY) -->
+                    <div class="vh-slide" id="vs1">
+                        <div class="vh-slide-inner">
+                            <span class="vh-eyebrow"><i class="fa-solid fa-fire-flame-curved"></i> Parmarth Niketan,
+                                Rishikesh</span>
+                            <h1 class="vh-title">Divine Evening Aarti<br><em>on the Banks of the Ganges</em></h1>
+                            <p class="vh-desc">Experience the most sacred and mesmerizing Ganga Aarti at Parmarth
+                                Niketan — where flames, chants, and devotion merge into one transcendent moment.</p>
+                            <div class="hero-trust-badges">
+                                <span class="badge-item"><i class="fa-solid fa-star"></i> 4.9 Google Rating</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-users"></i> 1000+ Guests</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-award"></i> 10+ Years</span>
+                            </div>
+                            <div class="vh-actions">
+                                <button class="btn btn-primary-hero" onclick="openPkgPanel('rishikesh')">Rishikesh
+                                    Package</button>
+                                <button class="btn btn-ghost-hero" onclick="openEnquiryModal()">Enquire Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Ganga Aarti - Triveni Ghat (LLM0Njj9zIA) -->
+                    <div class="vh-slide" id="vs2">
+                        <div class="vh-slide-inner">
+                            <span class="vh-eyebrow"><i class="fa-solid fa-om"></i> Triveni Ghat &amp; Parmarth
+                                Niketan</span>
+                            <h1 class="vh-title">Ganga Aarti Rishikesh<br><em>A Soulful Celebration</em></h1>
+                            <p class="vh-desc">Witness the timeless Ganga Aarti at Triveni Ghat, Shatrughan Ghat, and
+                                Parmarth Niketan — a deeply spiritual ritual that touches every heart.</p>
+                            <div class="hero-trust-badges">
+                                <span class="badge-item"><i class="fa-solid fa-star"></i> 4.9 Google Rating</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-users"></i> 1000+ Guests</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-award"></i> 10+ Years</span>
+                            </div>
+                            <div class="vh-actions">
+                                <button class="btn btn-primary-hero" onclick="openPkgPanel('rishikesh')">Rishikesh
+                                    Package</button>
+                                <button class="btn btn-ghost-hero" onclick="navigateToTab('packages')">All
+                                    Packages</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Serene Sunrise at Rishikesh Ghat (y7-slJCyj-M) -->
+                    <div class="vh-slide" id="vs3">
+                        <div class="vh-slide-inner">
+                            <span class="vh-eyebrow"><i class="fa-solid fa-sun"></i> Rishikesh Ghat - Morning
+                                Bliss</span>
+                            <h1 class="vh-title">Serene Sunrise<br><em>at Rishikesh Ghat</em></h1>
+                            <p class="vh-desc">Begin your day with the golden light of sunrise over the sacred Ganga — a
+                                moment of pure peace, reflection, and Himalayan morning bliss.</p>
+                            <div class="hero-trust-badges">
+                                <span class="badge-item"><i class="fa-solid fa-star"></i> 4.9 Google Rating</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-users"></i> 1000+ Guests</span>
+                                <span class="badge-sep">|</span>
+                                <span class="badge-item"><i class="fa-solid fa-award"></i> 10+ Years</span>
+                            </div>
+                            <div class="vh-actions">
+                                <button class="btn btn-primary-hero" onclick="navigateToTab('packages')">Explore
+                                    Journeys</button>
+                                <button class="btn btn-ghost-hero" onclick="navigateToTab('contact')">Plan Your
+                                    Trip</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /vh-slides -->
+
+                <!-- Controls -->
+                <div class="vh-controls">
+                    <button class="vh-arrow" id="vhPrev" aria-label="Previous Slide"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <div class="vh-dots" id="vhDots">
+                        <button class="vh-dot active" data-vs="0"
+                            aria-label="Go to slide 1: Beauty of Rishikesh"><span>Rishikesh Aerial</span></button>
+                        <button class="vh-dot" data-vs="1"
+                            aria-label="Go to slide 2: Divine Evening Aarti"><span>Evening Aarti</span></button>
+                        <button class="vh-dot" data-vs="2" aria-label="Go to slide 3: Ganga Aarti"><span>Ganga
+                                Aarti</span></button>
+                        <button class="vh-dot" data-vs="3" aria-label="Go to slide 4: Serene Sunrise"><span>Sunrise
+                                Ghat</span></button>
+                    </div>
+                    <button class="vh-arrow" id="vhNext" aria-label="Next Slide"><i
+                            class="fa-solid fa-chevron-right"></i></button>
+                </div>
+
+                <!-- Mute toggle -->
+                <button class="vh-mute-btn" id="vhMuteBtn" title="Toggle sound">
+                    <i class="fa-solid fa-volume-xmark" id="vhMuteIcon"></i>
+                </button>
+
+                <!-- Scroll cue -->
+                <div class="hero-scroll-cue">
+                    <span>Scroll</span>
+                    <div class="scroll-line"><span></span></div>
+                </div>
+
+            </div><!-- /video-hero -->
+
+            <!-- Trust Bar Section -->
+            <div class="container" style="margin-top: -30px; position: relative; z-index: 10;">
+                <div class="trust-bar">
+                    <div class="trust-item"><i class="fa-solid fa-star"></i><span>4.9 Google Rating</span></div>
+                    <div class="trust-item"><i class="fa-solid fa-users"></i><span>1000+ Happy Travellers</span></div>
+                    <div class="trust-item"><i class="fa-solid fa-award"></i><span>10+ Years Experience</span></div>
+                    <div class="trust-item"><i class="fa-solid fa-shield-halved"></i><span>100% Safe &amp;
+                            Verified</span></div>
+                </div>
+            </div>
+
+            <!-- 1 Stats Strip -->
+            <div class="stats-strip">
+                <div class="stat-item reveal-up">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <span class="stat-number" data-count="1000">0</span><span class="stat-plus">+</span>
+                    <p>Happy Travellers</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <p>Destinations Covered</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-icon"><i class="fa-solid fa-route"></i></div>
+                    <span class="stat-number" data-count="150">0</span><span class="stat-plus">+</span>
+                    <p>Curated Packages</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-icon"><i class="fa-solid fa-business-time"></i></div>
+                    <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                    <p>Years of Experience</p>
+                </div>
+            </div>
+
+            <!-- 2 Brand Introduction -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="home-intro-grid">
+                        <div class="home-intro-text reveal-up">
+                            <span class="eyebrow">Journeys through the Soul of Uttarakhand</span>
+                            <h2 class="section-heading">Reevah Trails<br><em>Journeys through the Soul of
+                                    Uttarakhand</em></h2>
+                            <p style="color:var(--grey-mid);margin-top:16px;font-size:.95rem;line-height:1.8;">From the
+                                sacred shrines of Kedarnath and Badrinath to the adrenaline rush of river rafting and
+                                bungee jumping, from peaceful yoga retreats to grand destination weddings in the
+                                Himalayas—Reevah Trails brings you the finest experiences across Uttarakhand.</p>
+                            <p style="color:var(--grey-mid);margin-top:14px;font-size:.95rem;line-height:1.8;">We
+                                specialize in carefully curated pilgrimage tours, mountain escapes, adventure
+                                activities, wellness programs, and bespoke celebrations. Backed by local knowledge and
+                                personalized hospitality, our team ensures every traveller experiences the true essence
+                                of Devbhoomi with comfort, authenticity, and care.</p>
+                            <p style="color:var(--grey-mid);margin-top:14px;font-size:.95rem;line-height:1.8;">One
+                                Destination. Endless Experiences.</p>
+                            <div class="intro-features" style="margin-top:28px;">
+                                <div class="intro-feature"><i class="fa-solid fa-check-circle"></i><span>Handcrafted
+                                        Uttarakhand Experiences</span></div>
+                                <div class="intro-feature"><i class="fa-solid fa-check-circle"></i><span>Trusted
+                                        Guidance for Sacred Journeys</span></div>
+                                <div class="intro-feature"><i class="fa-solid fa-check-circle"></i><span>Exclusive
+                                        Adventures &amp; Hidden Gems</span></div>
+                                <div class="intro-feature"><i class="fa-solid fa-check-circle"></i><span>Dedicated
+                                        Support From Start to Finish</span></div>
+                            </div>
+                            <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;">
+                                <button class="btn btn-primary" onclick="navigateToTab('packages')">Explore
+                                    Packages</button>
+                                <button class="btn btn-outline-forest" onclick="navigateToTab('contact')">Plan My
+                                    Journey</button>
+                            </div>
+                        </div>
+                        <div class="home-intro-images reveal-up">
+                            <div class="intro-img-stack">
+                                <img loading="lazy" src="asset/luxury_retreat.jpg" alt="Luxury Mountain Resort"
+                                    class="intro-img-main">
+                                <!-- <img loading="lazy" src="asset/yoga_retreat.jpg" alt="Yoga by the Ganges" class="intro-img-side"> -->
+                                <!-- <div class="intro-badge">
+                                    <i class="fa-solid fa-star"></i>
+                                    <div><strong>5 Star</strong><span>Rated Experiences</span></div>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Services 4-Card Grid -->
+            <div class="section-wrapper bg-beige">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">Best Travel Company in Rishikesh for Himalayan Adventures & Spiritual
+                            Journeys</span>
+                        <h2 class="section-heading">Our Signature Travel Experiences</h2>
+
+                        <p class="section-para">Experience expertly crafted Char Dham Yatra packages, Uttarakhand
+                            holidays, river rafting adventures, destination weddings, and wellness retreats. Our
+                            personalized travel solutions ensure memorable experiences across the most beautiful
+                            destinations in Uttarakhand.</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="svc-card reveal-up" onclick="navigateToTab('services')">
+                            <div class="svc-img"><img loading="lazy" src="asset/char_dham_temple.jpg"
+                                    alt="Chardham Yatra &amp; Tour Packages"></div>
+                            <div class="svc-body">
+                                <div class="svc-icon"><i class="fa-solid fa-plane-departure"></i></div>
+                                <h3>Chardham Yatra &amp; Tour Packages</h3>
+                                <p>Custom - Group - Spiritual - Honeymoon - Corporate</p>
+                                <div class="price-tag">From ₹35,000</div>
+                                <span class="svc-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <div class="svc-card reveal-up" onclick="navigateToTab('services')">
+                            <div class="svc-img"><img loading="lazy"
+                                    src="https://i.pinimg.com/736x/b1/51/44/b151440d23b93b1d764c07bf35c12dac.jpg"
+                                    alt="Adventure Activities"></div>
+                            <div class="svc-body">
+                                <div class="svc-icon"><i class="fa-solid fa-water"></i></div>
+                                <h3>Adventure Activities</h3>
+                                <p>Rafting - Trekking - Camping - Bungee - Zipline</p>
+                                <div class="price-tag">From ₹12,500</div>
+                                <span class="svc-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <div class="svc-card reveal-up" onclick="navigateToTab('services')">
+                            <div class="svc-img"><img loading="lazy" src="asset/hotel.png" alt="Hotel Stays"></div>
+                            <div class="svc-body">
+                                <div class="svc-icon"><i class="fa-solid fa-hotel"></i></div>
+                                <h3>Hotel Stays</h3>
+                                <p>Luxury Resorts - Boutique Cottages - Heritage Properties</p>
+                                <div class="price-tag">From ₹4,999</div>
+                                <span class="svc-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <div class="svc-card reveal-up" onclick="navigateToTab('services')">
+                            <div class="svc-img"><img loading="lazy" src="asset/yoga_retreat.jpg"
+                                    alt="Wellness Programme"></div>
+                            <div class="svc-body">
+                                <div class="svc-icon"><i class="fa-solid fa-spa"></i></div>
+                                <h3>Wellness Programme</h3>
+                                <p>Yoga - Meditation - Spa - Detox - Ayurveda</p>
+                                <div class="price-tag">From ₹18,999</div>
+                                <span class="svc-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <div class="svc-card reveal-up" onclick="navigateToTab('services')">
+                            <div class="svc-img"><img loading="lazy" src="asset/newwed.jpg" alt="Destination Weddings">
+                            </div>
+
+                            <div class="svc-body">
+                                <div class="svc-icon"><i class="fa-solid fa-ring"></i></div>
+                                <h3>Destination Weddings</h3>
+                                <p>Venues - Decor - Photography - Catering - Full Planning</p>
+                                <div class="price-tag">Bespoke Curation</div>
+                                <span class="svc-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Why Choose Us -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="why-grid">
+                        <div class="why-img-col reveal-up">
+                            <img loading="lazy" src="asset/mountain_trek.jpg" alt="Why Choose Reevah Trails"
+                                class="why-img">
+                            <div class="why-img-badge">
+                                <span class="badge-num">500<span style="font-size:1.2rem">+</span></span>
+                                <span class="badge-label">Happy Guests<br>Since 2020</span>
+                            </div>
+                        </div>
+                        <div class="why-content reveal-up">
+                            <span class="eyebrow">Why Reevah Trails</span>
+                            <h2 class="section-heading">The Difference Is<br>In The Details</h2>
+                            <p style="color:var(--grey-mid);margin-bottom:36px;">We aren't just another travel agency.
+                                We are passionate storytellers, local experts, and luxury architects who believe that
+                                every trip should feel like a personal celebration.</p>
+                            <div class="why-items">
+                                <div class="why-item">
+                                    <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+                                    <div class="why-text">
+                                        <h4>Luxury-First Philosophy</h4>
+                                        <p>Every partner hotel, resort, and transport is handpicked against our rigorous
+                                            luxury and safety standards.</p>
+                                    </div>
+                                </div>
+                                <div class="why-item">
+                                    <div class="why-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                    <div class="why-text">
+                                        <h4>Deep Local Knowledge</h4>
+                                        <p>Our team is rooted in Uttarakhand - we know the hidden temples, secret
+                                            trails, and best seasonal windows for every destination.</p>
+                                    </div>
+                                </div>
+                                <div class="why-item">
+                                    <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+                                    <div class="why-text">
+                                        <h4>24/7 Dedicated Support</h4>
+                                        <p>From booking to check-out, a named concierge is your direct point of contact,
+                                            reachable round the clock.</p>
+                                    </div>
+                                </div>
+                                <!-- <div class="why-item">
+                                    <div class="why-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                                    <div class="why-text">
+                                        <h4>Transparent Pricing</h4>
+                                        <p>No hidden charges. Our detailed quotes include every expense so you can plan
+                                            with absolute confidence.</p>
+                                    </div>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Popular Destinations -->
+            <div class="section-wrapper bg-beige">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">Explore Devbhoomi</span>
+                        <h2 class="section-heading">Popular Destinations in Uttarakhand</h2>
+                        <p class="section-para">Explore Kedarnath, Rishikesh, Badrinath, and other iconic destinations
+                            with the Best Travel Agency in Rishikesh. Discover customized Rishikesh Tour Packages,
+                            spiritual journeys, adventure tours, and wellness retreats across Uttarakhand.</p>
+                    </div>
+                    <div class="dest-grid">
+                        <div class="dest-card tall-dest reveal-up" onclick="navigateToTab('packages')">
+                            <img loading="lazy" src="asset/kedarnath.jpg" alt="Kedarnath">
+                            <div class="dest-overlay">
+                                <h3>Kedarnath</h3>
+                                <p>Sacred Himalayan Shrine - 3,583m altitude</p>
+                                <span class="dest-tag">Spiritual</span>
+                            </div>
+                        </div>
+                        <div class="dest-card reveal-up" onclick="navigateToTab('packages')">
+                            <img loading="lazy" src="asset/rishikesh_ganga.jpg" alt="Rishikesh">
+                            <div class="dest-overlay">
+                                <h3>Rishikesh</h3>
+                                <p>Yoga Capital - Ganges Adventures</p>
+                                <span class="dest-tag">Wellness</span>
+                            </div>
+                        </div>
+                        <div class="dest-card reveal-up" onclick="navigateToTab('packages')">
+                            <img loading="lazy" src="asset/mussoorie.png" alt="Mussoorie">
+                            <div class="dest-overlay">
+                                <h3>Mussoorie</h3>
+                                <p>Queen of Hills - Colonial Charm</p>
+                                <span class="dest-tag">Leisure</span>
+                            </div>
+                        </div>
+                        <div class="dest-card reveal-up" onclick="navigateToTab('packages')">
+                            <img loading="lazy" src="asset/chopta.png" alt="Chopta Tungnath">
+                            <div class="dest-overlay">
+                                <h3>Chopta &amp; Tungnath</h3>
+                                <p>Mini Switzerland - Trek to the Sky</p>
+                                <span class="dest-tag">Adventure</span>
+                            </div>
+                        </div>
+                        <div class="dest-card reveal-up" onclick="navigateToTab('packages')">
+                            <img loading="lazy" src="asset/badrinath.png" alt="Char Dham">
+                            <div class="dest-overlay">
+                                <h3>Char Dham Circuit</h3>
+                                <p>4 Holy Shrines - A Complete Pilgrimage</p>
+                                <span class="dest-tag">Pilgrimage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 How It Works -->
+            <div class="section-wrapper bg-forest">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow text-gold">The Reevah Process</span>
+                        <h2 class="section-heading text-white">How We Craft Your Journey</h2>
+                        <p class="section-para text-white" style="opacity:.7">From your first message to your last
+                            sunset - here's how we take care of everything.</p>
+                    </div>
+                    <div class="hiw-grid">
+                        <div class="hiw-step reveal-up">
+                            <div class="hiw-num">01</div>
+                            <div class="hiw-icon"><i class="fa-solid fa-comments"></i></div>
+                            <h4>Tell Us Your Dream</h4>
+                            <p>Share your travel dates, preferences, group size, and budget via WhatsApp or our inquiry
+                                form.</p>
+                        </div>
+                        <div class="hiw-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="hiw-step reveal-up">
+                            <div class="hiw-num">02</div>
+                            <div class="hiw-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+                            <h4>We Design Your Itinerary</h4>
+                            <p>Our experts craft a bespoke, day-by-day luxury itinerary - tailored to exactly your
+                                style and needs.</p>
+                        </div>
+                        <div class="hiw-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="hiw-step reveal-up">
+                            <div class="hiw-num">03</div>
+                            <div class="hiw-icon"><i class="fa-solid fa-hotel"></i></div>
+                            <h4>We Handle Everything</h4>
+                            <p>Hotels, transport, guides, permits, meals - we coordinate every detail so you travel
+                                stress-free.</p>
+                        </div>
+                        <div class="hiw-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="hiw-step reveal-up">
+                            <div class="hiw-num">04</div>
+                            <div class="hiw-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                            <h4>You Enjoy Every Moment</h4>
+                            <p>With a dedicated on-trip concierge on standby, just soak in the Himalayan magic and
+                                create memories.</p>
+                        </div>
+                    </div>
+                    <div class="text-center" style="margin-top:52px;">
+                        <button class="btn btn-primary-hero" onclick="navigateToTab('contact')">Start Your Journey
+                            Today</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 All 4 Featured Packages -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="section-header-flex reveal-up">
+                        <div>
+                            <span class="eyebrow">Curated Escapes</span>
+                            <h2 class="section-heading">All Featured Packages</h2>
+                        </div>
+                        <button class="btn btn-outline-forest" onclick="navigateToTab('packages')">Full Details</button>
+                    </div>
+                    <div class="home-pkg-grid">
+                        <!-- Rishikesh -->
+                        <div class="home-pkg-card reveal-up">
+                            <div class="hpkg-img"><img loading="lazy" src="asset/yoga_retreat.jpg"
+                                    alt="Rishikesh Retreat"><span class="hpkg-label">Wellness</span></div>
+                            <div class="hpkg-body">
+                                <div class="hpkg-row">
+                                    <h3>Rishikesh Retreat</h3><strong class="hpkg-price">Rs. 18,999</strong>
+                                </div>
+                                <p>Yoga, meditation &amp; river rafting at the adventure capital of India.</p>
+                                <ul class="hpkg-incl">
+                                    <li><i class="fa-solid fa-check"></i> Yoga &amp; Meditation Sessions</li>
+                                    <li><i class="fa-solid fa-check"></i> Guided River Rafting</li>
+                                    <li><i class="fa-solid fa-check"></i> 3N Luxury Stay + All Meals</li>
+                                </ul>
+                                <div class="hpkg-footer">
+                                    <button class="btn btn-forest btn-sm btn-inquire-direct"
+                                        data-package="Rishikesh Retreat">Inquire</button>
+                                    <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20Rishikesh%20Retreat%20package%20inquiry."
+                                        target="_blank" class="wa-link"><i class="fa-brands fa-whatsapp"></i>
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Char Dham -->
+                        <div class="home-pkg-card reveal-up">
+                            <div class="hpkg-img"><img loading="lazy" src="asset/char_dham_temple.jpg"
+                                    alt="Char Dham"><span class="hpkg-label">Spiritual</span></div>
+                            <div class="hpkg-body">
+                                <div class="hpkg-row">
+                                    <h3>Char Dham Yatra</h3><strong class="hpkg-price">Rs. 35,000</strong>
+                                </div>
+                                <p>All 4 divine shrines - Yamunotri, Gangotri, Kedarnath &amp; Badrinath.</p>
+                                <ul class="hpkg-incl">
+                                    <li><i class="fa-solid fa-check"></i> VIP Darshan at All Temples</li>
+                                    <li><i class="fa-solid fa-check"></i> Private SUV Transport</li>
+                                    <li><i class="fa-solid fa-check"></i> 5N Premium Hotel + Priest</li>
+                                </ul>
+                                <div class="hpkg-footer">
+                                    <button class="btn btn-forest btn-sm btn-inquire-direct"
+                                        data-package="Char Dham Yatra">Inquire</button>
+                                    <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20Char%20Dham%20Yatra%20inquiry."
+                                        target="_blank" class="wa-link"><i class="fa-brands fa-whatsapp"></i>
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Honeymoon -->
+                        <div class="home-pkg-card dark reveal-up">
+                            <div class="hpkg-img"><img loading="lazy" src="asset/luxury_couple.jpg"
+                                    alt="Honeymoon"><span class="hpkg-label gold-label">Romantic</span></div>
+                            <div class="hpkg-body">
+                                <div class="hpkg-row">
+                                    <h3>Luxury Honeymoon</h3><strong class="hpkg-price text-gold">Rs. 55,000</strong>
+                                </div>
+                                <p style="color: #fff;">Boutique resort, spa, candlelight dining &amp; breathtaking
+                                    valley views.</p>
+                                <ul class="hpkg-incl" style="color: #fff;">
+                                    <li style="color: #fff;"><i class="fa-solid fa-check text-gold"></i> Boutique Valley
+                                        Resort</li>
+                                    <li style="color: #fff;"><i class="fa-solid fa-check text-gold"></i> Couple's Spa
+                                        &amp; Dinner</li>
+                                    <li style="color: #fff;"><i class="fa-solid fa-check text-gold"></i> Airport
+                                        Transfers</li>
+                                </ul>
+                                <div class="hpkg-footer">
+                                    <button class="btn btn-gold btn-sm btn-inquire-direct"
+                                        data-package="Luxury Honeymoon">Inquire</button>
+                                    <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20Honeymoon%20package%20inquiry."
+                                        target="_blank" class="wa-link gold"><i class="fa-brands fa-whatsapp"></i>
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Adventure -->
+                        <div class="home-pkg-card reveal-up">
+                            <div class="hpkg-img"><img loading="lazy"
+                                    src="https://i.pinimg.com/736x/b1/51/44/b151440d23b93b1d764c07bf35c12dac.jpg"
+                                    alt="Adventure"><span class="hpkg-label">Adventure</span></div>
+                            <div class="hpkg-body">
+                                <div class="hpkg-row">
+                                    <h3>Adventure Weekend</h3><strong class="hpkg-price">Rs. 12,500</strong>
+                                </div>
+                                <p>White water rafting, starlit camping &amp; premium mountain sports in 2 days.</p>
+                                <ul class="hpkg-incl">
+                                    <li><i class="fa-solid fa-check"></i> 16km Rafting + Camping</li>
+                                    <li><i class="fa-solid fa-check"></i> Bonfire &amp; All Meals</li>
+                                    <li><i class="fa-solid fa-check"></i> Safety Gear + Bungee Options</li>
+                                </ul>
+                                <div class="hpkg-footer">
+                                    <button class="btn btn-forest btn-sm btn-inquire-direct"
+                                        data-package="Adventure Weekend">Inquire</button>
+                                    <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20Adventure%20Weekend%20inquiry."
+                                        target="_blank" class="wa-link"><i class="fa-brands fa-whatsapp"></i>
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 Testimonials - 3 cards grid -->
+            <div class="section-wrapper bg-forest">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow text-gold">Guest Stories</span>
+                        <h2 class="section-heading text-white">What Our Guests Cherish</h2>
+                    </div>
+                    <div class="testi-grid">
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"Our destination wedding at Reevah Trails was nothing short of a dream. The coordination,
+                                custom decors, and the Himalayan backdrop felt truly surreal."</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">M</div>
+                                <div><strong>Malini &amp; Kabir</strong><span>Mumbai - Destination Wedding</span></div>
+                            </div>
+                        </div>
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"The Char Dham Yatra package was impeccably organized. From luxury hotels to smooth
+                                transport and a knowledgeable priest - every detail was perfectly handled."</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">P</div>
+                                <div><strong>Prakash &amp; Savitri</strong><span>Delhi - Char Dham Yatra</span></div>
+                            </div>
+                        </div>
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"The wellness retreat in Rishikesh completely transformed me. Morning yoga by the Ganges,
+                                Ayurvedic treatments, and mindful meals - 10/10 experience!"</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">A</div>
+                                <div><strong>Priya M.</strong><span>Bangalore - Wellness Retreat</span></div>
+                            </div>
+                        </div>
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"The Adventure Weekend was the best 2 days of my life. The rafting guide was amazing,
+                                camping setup was cozy, and bonfire under the stars was magical."</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">R</div>
+                                <div><strong>Rohit S.</strong><span>Pune - Adventure Weekend</span></div>
+                            </div>
+                        </div>
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"Our honeymoon package was beyond expectations. The boutique resort was stunning, the spa
+                                was world-class, and the candlelight dinner view of the valley was priceless."</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">N</div>
+                                <div><strong>Neha &amp; Arjun</strong><span>Hyderabad - Luxury Honeymoon</span></div>
+                            </div>
+                        </div>
+                        <div class="testi-static-card reveal-up">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></div>
+                            <p>"Reevah Trails made our corporate retreat to Mussoorie absolutely seamless - from team
+                                activities to gala dinner. Our team is still talking about it months later."</p>
+                            <div class="testi-author">
+                                <div class="testi-avatar">S</div>
+                                <div><strong>Suresh K.</strong><span>Chennai - Corporate Retreat</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 Instagram / Social Showcase Strip -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">Follow Our Journey</span>
+                        <h2 class="section-heading">@reevahtrails on Instagram</h2>
+                        <p class="section-para">Real moments, real guests, real magic. Follow us for daily doses of
+                            Himalayan beauty and travel inspiration.</p>
+                    </div>
+                    <div class="insta-grid">
+                        <div class="insta-item reveal-up"><img loading="lazy" src="asset/himalayan_wedding.jpg"
+                                alt="Wedding in Himalayas">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                        <div class="insta-item reveal-up"><img loading="lazy" src="asset/rishikesh_ganga.jpg"
+                                alt="Rishikesh Ganga">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                        <div class="insta-item reveal-up"><img loading="lazy" src="asset/kedarnath.jpg"
+                                alt="Kedarnath Temple">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                        <div class="insta-item reveal-up"><img loading="lazy" src="asset/yoga_retreat.jpg"
+                                alt="Yoga Retreat">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                        <div class="insta-item reveal-up"><img loading="lazy"
+                                src="https://i.pinimg.com/736x/b1/51/44/b151440d23b93b1d764c07bf35c12dac.jpg"
+                                alt="River Rafting">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                        <div class="insta-item reveal-up"><img loading="lazy" src="asset/mussoorie.png"
+                                alt="Mussoorie Hills">
+                            <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                        </div>
+                    </div>
+                    <div class="text-center" style="margin-top:40px;">
+                        <a href="https://instagram.com/reevahtrails" target="_blank" class="btn btn-outline-forest"><i
+                                class="fa-brands fa-instagram"></i> &nbsp;Follow @reevahtrails</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 CTA Banner -->
+            <div class="cta-strip reveal-up">
+                <div class="container cta-strip-inner">
+                    <div>
+                        <h2>Ready to Begin Your Sacred Journey?</h2>
+                        <p>Speak with a dedicated luxury travel concierge today - no commitment required.</p>
+                    </div>
+                    <div class="cta-strip-btns">
+                        <button class="btn btn-primary" onclick="navigateToTab('contact')">Plan My Journey</button>
+                        <a href="https://wa.me/919058877962" target="_blank" class="btn btn-wa"><i
+                                class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <section class="faq-section section-wrapper bg-beige">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">Got Questions?</span>
+                        <h2 class="section-heading">Frequently Asked Questions</h2>
+                        <p class="section-para">Find answers to common queries about our travel packages, guidelines,
+                            and booking process.</p>
+                    </div>
+                    <div class="faq-list">
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">What is the best time to visit Uttarakhand? <i
+                                    class="fa-solid fa-chevron-down faq-chevron"></i></summary>
+                            <div class="faq-answer">
+                                <p>Uttarakhand is a year-round destination. March to June is ideal for sightseeing and
+                                    trekking, July to September is perfect for the Valley of Flowers and lush green
+                                    views, and October to February offers snow sports in Auli and crisp Himalayan
+                                    vistas.</p>
+                            </div>
+                        </details>
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">What are the essential travel guidelines for Char Dham Yatra?
+                                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Biometric registration is mandatory for all pilgrims. It is recommended to carry warm
+                                    clothing, comfortable trekking shoes, and basic medical supplies. Ensure physical
+                                    fitness as the pilgrimage involves high-altitude treks.</p>
+                            </div>
+                        </details>
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">Do you offer customized holiday packages? <i
+                                    class="fa-solid fa-chevron-down faq-chevron"></i></summary>
+                            <div class="faq-answer">
+                                <p>Yes! We specialize in bespoke curations. Our luxury travel concierge will design an
+                                    itinerary completely tailored to your travel dates, preferred pace, guest count, and
+                                    specific interests.</p>
+                            </div>
+                        </details>
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">What safety measures are taken for adventure activities? <i
+                                    class="fa-solid fa-chevron-down faq-chevron"></i></summary>
+                            <div class="faq-answer">
+                                <p>All adventure activities (river rafting, bungee jumping, etc.) are managed by
+                                    certified professional instructors with high-grade safety equipment. We follow
+                                    strict international safety protocols at every step.</p>
+                            </div>
+                        </details>
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">How can I book a destination wedding in Rishikesh? <i
+                                    class="fa-solid fa-chevron-down faq-chevron"></i></summary>
+                            <div class="faq-answer">
+                                <p>You can send an inquiry through our form or contact us directly on WhatsApp. We
+                                    provide end-to-end wedding planning, including venue scouting, guest concierge,
+                                    thematic decor, catering, and legal assistance.</p>
+                            </div>
+                        </details>
+                        <details class="faq-item reveal-up">
+                            <summary class="faq-question">What is your booking and cancellation policy? <i
+                                    class="fa-solid fa-chevron-down faq-chevron"></i></summary>
+                            <div class="faq-answer">
+                                <p>To secure a booking, a partial advance payment is required. Cancellation policies
+                                    vary based on the package and partner hotels. Detailed cancellation terms will be
+                                    shared with you during itinerary finalization.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+        </section><!-- /home -->
+
+
+        <!-- ============================
+         ABOUT PAGE
+    ============================= -->
+        <section id="about" class="tab-content">
+            <!-- About Hero Banner -->
+            <div class="inner-page-hero" style="background-image:  url('asset/about.png');">
+                <!-- <div class="inner-hero-content">
+                    <span class="eyebrow text-gold">Our Story</span>
+                    <h1>Where Journeys<br>Become Celebrations</h1>
+                </div> -->
+            </div>
+
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-text reveal-up">
+                            <span class="eyebrow">Brand Story</span>
+                            <h2 class="section-heading">Crafting Sacred Memories</h2>
+                            <p class="section-para">Reevah Trails was born from a simple realization - that travel is
+                                not just about visiting places, but about celebrating life itself. With deep roots in
+                                the hills of Uttarakhand, our founders envisioned a platform offering premium luxury
+                                experiences while strictly preserving the spiritual and natural integrity of these
+                                sacred mountains.</p>
+                            <p>Every itinerary is personally designed and vetted by our founders, ensuring that each
+                                journey carries a soulful authenticity that simply cannot be replicated by generic tour
+                                operators.</p>
+                            <h3>Vision &amp; Mission</h3>
+                            <p>To redefine Himalayan luxury tourism through curated, sustainable, and deeply
+                                personalized service - connecting global visitors to the cultural, spiritual, and
+                                natural heartbeat of Uttarakhand.</p>
+                        </div>
+                        <div class="about-image-col reveal-up">
+                            <div class="about-img-wrap">
+                                <img loading="lazy" src="asset/aboutus2.png" alt="Reevah Trails Founders Vision"
+                                    class="about-main-img">
+                                <div class="about-gold-frame"></div>
+                                <div class="about-badge-float">
+                                    <span class="badge-num">10+</span>
+                                    <span class="badge-label">Years of<br>Luxury Travel</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Values Grid -->
+            <div class="section-wrapper bg-beige">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">What Sets Us Apart</span>
+                        <h2 class="section-heading">Our Core Values</h2>
+                    </div>
+                    <div class="values-grid">
+                        <div class="value-card reveal-up">
+                            <div class="value-icon"><i class="fa-solid fa-gem"></i></div>
+                            <h4>Luxury Focus</h4>
+                            <p>We partner exclusively with elite boutique properties and premium transport providers to
+                                ensure flawless comfort.</p>
+                        </div>
+                        <div class="value-card reveal-up">
+                            <div class="value-icon"><i class="fa-solid fa-heart"></i></div>
+                            <h4>Personalized Service</h4>
+                            <p>A dedicated concierge is assigned to you from day one, providing custom care throughout
+                                every step of your journey.</p>
+                        </div>
+                        <div class="value-card reveal-up">
+                            <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <h4>Nature &amp; Spirituality</h4>
+                            <p>We design journeys that align with local traditions and eco-conscious standards, giving
+                                back to the sacred land.</p>
+                        </div>
+                        <div class="value-card reveal-up">
+                            <div class="value-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h4>Trust &amp; Reliability</h4>
+                            <p>Transparent pricing, verified properties, and 24/7 support make Reevah Trails one of
+                                Uttarakhand's most trusted names.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Journey Timeline -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="section-header-center reveal-up">
+                        <span class="eyebrow">The Reevah Journey</span>
+                        <h2 class="section-heading">Your Conversion Path</h2>
+                    </div>
+                    <div class="journey-steps">
+                        <div class="step reveal-up">
+                            <div class="step-num">01</div>
+                            <div class="step-body">
+                                <h4>Visitor Lands</h4>
+                                <p>Hero banner &amp; gallery capture your attention and imagination.</p>
+                            </div>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step reveal-up">
+                            <div class="step-num">02</div>
+                            <div class="step-body">
+                                <h4>Browses</h4>
+                                <p>Explore inspiring gallery images and curated package deals.</p>
+                            </div>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step reveal-up">
+                            <div class="step-num">03</div>
+                            <div class="step-body">
+                                <h4>Inquires</h4>
+                                <p>Contacts via form or floating WhatsApp button with ease.</p>
+                            </div>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step reveal-up">
+                            <div class="step-num">04</div>
+                            <div class="step-body">
+                                <h4>Consultation</h4>
+                                <p>Our team customizes a luxury itinerary just for you.</p>
+                            </div>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step reveal-up">
+                            <div class="step-num">05</div>
+                            <div class="step-body">
+                                <h4>Journey Begins</h4>
+                                <p>Your sacred Himalayan journey commences with Reevah Trails.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /about -->
+
+
+        <!-- ============================
+         SERVICES PAGE
+    ============================= -->
+        <section id="services" class="tab-content">
+            <div class="inner-page-hero" style="background-image:  url('asset/Our.png');">
+                <!-- <div class="innre-hero-content">
+                    <span class="eyebrow text-gold">Signature Offerings</span>
+                    <h1>Our Services</h1>
+                </div> -->
+            </div>
+
+            <div class="section-wrapper">
+                <div class="container">
+
+                    <!-- Service 1 - Chardham Yatra -->
+                    <div class="svc-row reveal-up">
+                        <div class="svc-row-img"><img loading="lazy" src="asset/Ourservices.png" alt="Tour Packages">
+                        </div>
+                        <div class="svc-row-content">
+                            <div class="svc-row-icon"><i class="fa-solid fa-plane-departure"></i></div>
+                            <span class="eyebrow">01 / 05</span>
+                            <h2>Chardham Yatra &amp; Tour Packages</h2>
+                            <p class="lead">Best Travel Agency in Rishikesh for Spiritual &amp; Leisure Journeys.</p>
+                            <p>From the sacred Chardham circuit to the best places to visit in Rishikesh and the scenic
+                                hills of Mussoorie — we craft bespoke itineraries with verified premium hotels, private
+                                transport, and expert local guides.</p>
+                            <ul class="svc-bullets">
+                                <li>Best Tour Packages in Rishikesh</li>
+                                <li>Best Places to Visit in Rishikesh</li>
+                                <li>Best Places to Visit in Mussoorie</li>
+                                <li>Customized Chardham Yatra Itineraries</li>
+                                <li>Luxury Honeymoon &amp; Corporate Tour Packages</li>
+                            </ul>
+                            <button class="btn btn-primary btn-inquire-direct" data-package="Tour Packages">Inquire Now
+                                <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="svc-divider"></div>
+
+                    <!-- Service 2 - Adventure Activities -->
+                    <div class="svc-row reverse reveal-up">
+                        <div class="svc-row-img"><img loading="lazy"
+                                src="https://i.pinimg.com/736x/b1/51/44/b151440d23b93b1d764c07bf35c12dac.jpg"
+                                alt="Adventure Activities"></div>
+                        <div class="svc-row-content">
+                            <div class="svc-row-icon"><i class="fa-solid fa-water"></i></div>
+                            <span class="eyebrow">02 / 05</span>
+                            <h2>Adventure Activities</h2>
+                            <p class="lead">Adrenaline-fuelled experiences with international safety standards.</p>
+                            <p>Conquer the wild side of Rishikesh — from Ganges rapids to India's highest bungee jumping
+                                point, managed by certified guides with elite safety gear at every step.</p>
+                            <ul class="svc-bullets">
+                                <li>River Rafting on Ganges Rapids</li>
+                                <li>Bungee Jumping — India's Highest Point</li>
+                                <li>Giant Swing &amp; Zipline</li>
+                                <li>Rock Climbing &amp; Rappelling</li>
+                                <li>Premium Camping with Bonfire &amp; Music</li>
+                            </ul>
+                            <button class="btn btn-primary btn-inquire-direct"
+                                data-package="Adventure Activities">Inquire Now <i
+                                    class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="svc-divider"></div>
+
+                    <!-- Service 3 - Hotel Stays -->
+                    <div class="svc-row reveal-up">
+                        <div class="svc-row-img"><img loading="lazy" src="asset/hotel.png" alt="Hotel Stays"></div>
+                        <div class="svc-row-content">
+                            <div class="svc-row-icon"><i class="fa-solid fa-hotel"></i></div>
+                            <span class="eyebrow">03 / 05</span>
+                            <h2>Hotel Stays</h2>
+                            <p class="lead">Best Hotels in Rishikesh Near the River — Curated for You.</p>
+                            <p>Wake up to the sound of Maa Ganga. We partner with the finest riverside resorts, boutique
+                                retreats, and heritage properties in Rishikesh — offering unmatched views, comfort, and
+                                personalised service.</p>
+                            <ul class="svc-bullets">
+                                <li>Best Hotels in Rishikesh Near River Ganga</li>
+                                <li>Luxury Riverside Resorts &amp; Boutique Retreats</li>
+                                <li>Heritage &amp; Eco-Friendly Properties</li>
+                                <li>Verified Star-Rated Hotels at Best Rates</li>
+                                <li>Personalised Room Upgrades &amp; Special Setups</li>
+                            </ul>
+                            <button class="btn btn-primary btn-inquire-direct" data-package="Hotel Stays">Inquire Now
+                                <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="svc-divider"></div>
+
+                    <!-- Service 4 - Wellness Retreats -->
+                    <div class="svc-row reverse reveal-up">
+                        <div class="svc-row-img"><img loading="lazy" src="asset/our5.png" alt="Wellness Retreats"></div>
+                        <div class="svc-row-content">
+                            <div class="svc-row-icon"><i class="fa-solid fa-spa"></i></div>
+                            <span class="eyebrow">04 / 05</span>
+                            <h2>Wellness Retreat Packages</h2>
+                            <p class="lead">Transformative healing for mind, body &amp; soul in Rishikesh.</p>
+                            <p>Reconnect with your deepest self in the yoga capital of the world. From sound healing
+                                sessions by the Ganges to crystal healing and Reiki — every program is crafted to
+                                restore
+                                your elemental balance.</p>
+                            <ul class="svc-bullets">
+                                <li>Yoga &amp; Meditation Retreats</li>
+                                <li>Sound Healing by the Ganges</li>
+                                <li>Reiki Healing Sessions</li>
+                                <li>Crystal Healing &amp; Energy Therapy</li>
+                                <li>Ayurvedic Spa &amp; Detox Programs</li>
+                            </ul>
+                            <button class="btn btn-primary btn-inquire-direct" data-package="Wellness Retreats">Inquire
+                                Now <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="svc-divider"></div>
+
+                    <!-- Service 5 - Destination Weddings -->
+                    <div class="svc-row reveal-up">
+                        <div class="svc-row-img"><img loading="lazy" src="asset/wedding.png" alt="Destination Weddings">
+                        </div>
+                        <div class="svc-row-content">
+                            <div class="svc-row-icon"><i class="fa-solid fa-ring"></i></div>
+                            <span class="eyebrow">05 / 05</span>
+                            <h2>Destination Weddings</h2>
+                            <p class="lead">In the Lap of Himalayan Mountains & Blessed by Maa Ganga </p>
+                            <p>From scouting boutique heritage venues and designing gold-accented decors, to lighting,
+                                mountain photography, and rich local catering - we execute every detail to perfection.
+                            </p>
+                            <ul class="svc-bullets">
+                                <li>best destination wedding in Rishikesh </li>
+                                <li>Handpicked Luxury Mountain Venues</li>
+                                <li>Thematic Decor &amp; Floral Arrangements</li>
+                                <li>Professional Cinematography &amp; Catering</li>
+                                <li>Full Wedding Planning &amp; Guest Concierge</li>
+                            </ul>
+                            <button class="btn btn-primary btn-inquire-direct"
+                                data-package="Destination Weddings">Inquire Now <i
+                                    class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section><!-- /services -->
+
+
+        <!-- ============================
+         GALLERY PAGE
+    ============================= -->
+        <section id="gallery" class="tab-content">
+            <div class="inner-page-hero" style="background-image:  url('asset/galleryimg1.png');">
+                <div class="inner-hero-content">
+                    <span class="eyebrow text-gold">Visual Inspirations</span>
+                    <h1>The Reevah Gallery</h1>
+                </div>
+            </div>
+
+            <div class="section-wrapper">
+                <div class="container">
+                    <!-- Filters -->
+                    <div class="gallery-filters reveal-up">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="weddings">Weddings</button>
+                        <button class="filter-btn" data-filter="mountains">Mountains</button>
+                        <button class="filter-btn" data-filter="rafting">Adventure</button>
+                        <button class="filter-btn" data-filter="wellness">Wellness</button>
+                        <button class="filter-btn" data-filter="luxury">Luxury Stays</button>
+                        <button class="filter-btn" data-filter="sightseeing">Sightseeing</button>
+                        <button class="filter-btn" data-filter="guests">Happy Guests</button>
+                    </div>
+
+                    <!-- Gallery Grid -->
+                    <div class="gallery-grid" id="galleryGrid">
+
+                        <!-- Weddings -->
+                        <div class="gal-item tall" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/himalayan_wedding.jpg" alt="Himalayan Wedding Ceremony">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/wedding.png" alt="Destination Wedding Rishikesh">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- New Wedding Gallery Additions -->
+                        <div class="gal-item tall" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T004825.649.jpg"
+                                alt="Outdoor Wedding Reception in the Hills">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T004842.684.jpg"
+                                alt="Scenic Outdoor Wedding Ceremony Setup">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T004848.951.jpg"
+                                alt="Pastel Mandap Wedding Setup by the Ganga">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T004723.643.jpg"
+                                alt="Rustic Riverside Wedding Mandap">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/newwed.jpg" alt="Luxury Destination Wedding in Uttarakhand">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="weddings" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Reva and Zach.jpg"
+                                alt="Bride and Groom at Destination Wedding">
+                            <div class="gal-overlay"><span>Weddings</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+
+
+
+                        <!-- Adventure -->
+                        <div class="gal-item" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://i.pinimg.com/736x/b1/51/44/b151440d23b93b1d764c07bf35c12dac.jpg"
+                                alt="River Rafting Rishikesh">
+                            <div class="gal-overlay"><span>River Rafting</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <div class="gal-item" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
+                                alt="Mountain Trekking Adventure">
+                            <div class="gal-overlay"><span>Trekking</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <div class="gal-item" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80"
+                                alt="Camping by the River">
+                            <div class="gal-overlay"><span>Camping</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- New Adventure Gallery Additions -->
+                        <div class="gal-item tall" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/@sereenaramoss.jpg" alt="Zipline Adventure in Rishikesh">
+                            <div class="gal-overlay"><span>Adventure</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Tours in Georgia.jpg" alt="Paragliding in Uttarakhand">
+                            <div class="gal-overlay"><span>Adventure</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="rafting" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/rafting.jpg" alt="White Water Rafting on the Ganges">
+                            <div class="gal-overlay"><span>Adventure</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- Wellness -->
+                        <div class="gal-item" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/yoga_retreat.jpg" alt="Yoga & Wellness Retreats">
+                            <div class="gal-overlay"><span>Yoga</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/our5.png" alt="Wellness Retreat Rishikesh">
+                            <div class="gal-overlay"><span>Wellness</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800&q=80"
+                                alt="Meditation by the Ganges">
+                            <div class="gal-overlay"><span>Meditation</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=800&q=80"
+                                alt="Sound Healing Session">
+                            <div class="gal-overlay"><span>Sound Healing</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- New Wellness Gallery Additions -->
+                        <div class="gal-item tall" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/🔁 Wellness Routines I Replaced After Turning 30.jpg"
+                                alt="Morning Yoga Retreat by the Ganges">
+                            <div class="gal-overlay"><span>Wellness</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="asset/Ashrams in Rishikesh for Permanent Stay_ A Path to Spiritual Living and Inner Peace.jpg"
+                                alt="Yoga and Meditation Session at Rishikesh Ashram">
+                            <div class="gal-overlay"><span>Wellness</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="wellness" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="asset/Rishikesh Yoga Retreat by the Ganga _ Spiritual Wellness in Uttarakhand.jpg"
+                                alt="Spiritual Wellness Retreat in Rishikesh">
+                            <div class="gal-overlay"><span>Wellness</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+
+                        <!-- Luxury Stays -->
+                        <div class="gal-item tall" data-cat="luxury" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/luxury_retreat.jpg" alt="Luxury Mountain Resort">
+                            <div class="gal-overlay"><span>Luxury Stay</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="luxury" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/hotel.png" alt="Best Hotels in Rishikesh">
+                            <div class="gal-overlay"><span>Hotel Stays</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="luxury" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/luxury_couple.jpg" alt="Luxury Romantic Retreat">
+                            <div class="gal-overlay"><span>Couple Retreat</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="luxury" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/luxury_retrea1t.jpg" alt="Riverside Luxury Cottage">
+                            <div class="gal-overlay"><span>Riverside Cottage</span><i class="fa-solid fa-expand"></i>
+                            </div>
+                        </div>
+                        <div class="gal-item" data-cat="luxury" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80"
+                                alt="Luxury Pool Resort">
+                            <div class="gal-overlay"><span>Resort Pool</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- Mountains & Sightseeing -->
+                        <div class="gal-item" data-cat="mountains" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/mountain_trek.jpg" alt="Mountain Trek Uttarakhand">
+                            <div class="gal-overlay"><span>Mountains</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/kedarnath.jpg" alt="Kedarnath Temple">
+                            <div class="gal-overlay"><span>Kedarnath</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/char_dham_temple.jpg" alt="Char Dham Yatra">
+                            <div class="gal-overlay"><span>Chardham</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/badrinath.png" alt="Badrinath Temple">
+                            <div class="gal-overlay"><span>Badrinath</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/rishikesh_ganga.jpg" alt="Rishikesh Ganga Aarti">
+                            <div class="gal-overlay"><span>Rishikesh</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/mussoorie.png" alt="Mussoorie Hill Station">
+                            <div class="gal-overlay"><span>Mussoorie</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/chopta.png" alt="Chopta - Mini Switzerland">
+                            <div class="gal-overlay"><span>Chopta</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/lansdowne.png" alt="Lansdowne Hill Station">
+                            <div class="gal-overlay"><span>Lansdowne</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/valley.png" alt="Valley of Flowers Uttarakhand">
+                            <div class="gal-overlay"><span>Valley of Flowers</span><i class="fa-solid fa-expand"></i>
+                            </div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/nainital lake.png" alt="Nainital Lake View">
+                            <div class="gal-overlay"><span>Nainital</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Wildlife.png" alt="Wildlife Uttarakhand">
+                            <div class="gal-overlay"><span>Wildlife</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="mountains" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/choptaa.png" alt="Chopta Snow Trek">
+                            <div class="gal-overlay"><span>Snow Trek</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- New Mountain & Sightseeing Additions -->
+                        <div class="gal-item" data-cat="mountains" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Blue Ridge – Backpack & Rock Climb (Adults).jpg"
+                                alt="Mountain Trekking and Backpacking in Uttarakhand">
+                            <div class="gal-overlay"><span>Mountains</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="mountains" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Hampta Pass.jpg"
+                                alt="Scenic Mountain Lake Trek in Uttarakhand">
+                            <div class="gal-overlay"><span>Mountains</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/Sahastradhara, Dehradun, Uttarakhand,India_.jpg"
+                                alt="Sahastradhara Waterfalls in Dehradun">
+                            <div class="gal-overlay"><span>Sightseeing</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T003729.309.jpg"
+                                alt="Suspension Bridge over River Ganges in Rishikesh">
+                            <div class="gal-overlay"><span>Sightseeing</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="sightseeing" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/An Evening in Haridwar! (1).jpg"
+                                alt="Ganga Aarti at Har Ki Pauri Haridwar">
+                            <div class="gal-overlay"><span>Sightseeing</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- Happy Guests -->
+                        <div class="gal-item" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/anuli skinng.png" alt="Happy Guest Experience">
+                            <div class="gal-overlay"><span>Happy Guests</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <div class="gal-item" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+                                alt="Family Tour Uttarakhand">
+                            <div class="gal-overlay"><span>Family Tours</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80"
+                                alt="Group Tour Happy Travellers">
+                            <div class="gal-overlay"><span>Group Tours</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                        <!-- New Happy Guests Additions -->
+                        <div class="gal-item tall" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T011543.437.jpg"
+                                alt="Happy Couple enjoying Himalayan Views">
+                            <div class="gal-overlay"><span>Happy Guests</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T012458.918.jpg"
+                                alt="Happy Guests after River Rafting Adventure">
+                            <div class="gal-overlay"><span>Happy Guests</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item tall" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T012447.619.jpg"
+                                alt="Happy Travellers River Rafting in Rishikesh">
+                            <div class="gal-overlay"><span>Happy Guests</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+                        <div class="gal-item" data-cat="guests" onclick="openLightbox(this)">
+                            <img loading="lazy" src="asset/download - 2026-06-24T012236.800.jpg"
+                                alt="Group Tour Travellers Celebrating in Uttarakhand">
+                            <div class="gal-overlay"><span>Happy Guests</span><i class="fa-solid fa-expand"></i></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section><!-- /gallery -->
+
+
+        <!-- ============================
+         PACKAGES PAGE
+    ============================= -->
+        <section id="packages" class="tab-content">
+            <div class="inner-page-hero"
+                style="background-image: linear-gradient(rgba(10,20,15,0.72),rgba(10,20,15,0.5)), url('asset/packagesimg.png');">
+                <div class="inner-hero-content">
+                    <span class="eyebrow text-gold">Curated Uttarakhand Journeys</span>
+                    <h1>Our Travel Packages</h1>
+                    <p style="color:rgba(255,255,255,.7);font-size:1.05rem;margin-top:12px;max-width:560px;">11
+                        handcrafted journeys across Uttarakhand - from sacred pilgrimages to Himalayan treks.</p>
+                </div>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="pkg-filter-bar">
+                <div class="container">
+                    <div class="pkg-filter-inner">
+                        <button class="pkg-filter-btn active" data-pkgfilter="all">All <span>11</span></button>
+                        <button class="pkg-filter-btn" data-pkgfilter="spiritual">Spiritual &amp; Pilgrimage
+                            <span>2</span></button>
+                        <button class="pkg-filter-btn" data-pkgfilter="leisure">Leisure &amp; Hills
+                            <span>5</span></button>
+                        <button class="pkg-filter-btn" data-pkgfilter="trek">Treks &amp; Adventure
+                            <span>3</span></button>
+                        <button class="pkg-filter-btn" data-pkgfilter="wildlife">Wildlife <span>1</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package Cards Grid -->
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="pkg-cards-grid" id="pkgCardsGrid">
+
+                        <!-- 1. Do Dham Yatra -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="spiritual" data-pkgid="dodham">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/badrinath.png"
+                                    alt="Do Dham Yatra">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Spiritual</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('dodham')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 06N / 07D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Kedarnath &amp; Badrinath</div>
+                                <h3 class="pkg-ecard-title">Do Dham Yatra</h3>
+                                <p class="pkg-ecard-desc">A sacred 7-day pilgrimage covering Kedarnath &amp; Badrinath -
+                                    the two most revered Himalayan shrines.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Transport</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('dodham')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Char Dham Yatra -->
+                        <div class="pkg-ecard pkg-ecard-featured reveal-up" data-pkgfilter="spiritual"
+                            data-pkgid="chardham">
+                            <div class="pkg-popular-badge">Most Popular</div>
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/char_dham_temple.jpg"
+                                    alt="Char Dham Yatra">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Pilgrimage</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('chardham')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 10N / 11D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> All 4 Dhams</div>
+                                <h3 class="pkg-ecard-title">Char Dham Yatra</h3>
+                                <p class="pkg-ecard-desc">The complete 11-day sacred circuit - Yamunotri, Gangotri,
+                                    Kedarnath &amp; Badrinath.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Transport</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('chardham')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Mussoorie -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="leisure" data-pkgid="mussoorie">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/mussoorie.png"
+                                    alt="Mussoorie Tour">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Leisure</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('mussoorie')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Mussoorie</div>
+                                <h3 class="pkg-ecard-title">Mussoorie Tour</h3>
+                                <p class="pkg-ecard-desc">The Queen of Hills - Kempty Falls, Gun Hill, Mall Road &amp;
+                                    Lal Tibba in 3 beautiful days.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Sightseeing</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('mussoorie')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Rishikesh -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="leisure" data-pkgid="rishikesh">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/rishikesh_ganga.jpg"
+                                    alt="Rishikesh Tour">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Wellness</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('rishikesh')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Rishikesh</div>
+                                <h3 class="pkg-ecard-title">Rishikesh Tour</h3>
+                                <p class="pkg-ecard-desc">Ganga Aarti, Ram Jhula, Parmarth Niketan &amp; optional
+                                    rafting - spiritual adventure in 3 days.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Transport</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('rishikesh')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Nainital -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="leisure" data-pkgid="nainital">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/nainital lake.png" alt="Nainital">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Hills</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('nainital')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Nainital</div>
+                                <h3 class="pkg-ecard-title">Nainital Lake &amp; Hills</h3>
+                                <p class="pkg-ecard-desc">Naini Lake, Naina Devi Temple, Snow View Point ropeway &amp;
+                                    nearby lakes - a perfect hill escape.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Sightseeing</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('nainital')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6. Valley of Flowers -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="trek" data-pkgid="valleyflowers">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/valley.png"
+                                    alt="Valley of Flowers">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">UNESCO Trek</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('valleyflowers')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 05N / 06D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Govindghat</div>
+                                <h3 class="pkg-ecard-title">Valley of Flowers &amp; Hemkund</h3>
+                                <p class="pkg-ecard-desc">Trek through the UNESCO World Heritage Valley of Flowers and
+                                    visit the sacred Hemkund Sahib.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Guide</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('valleyflowers')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7. Tungnath -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="trek" data-pkgid="tungnath">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/choptaa.png" alt="Tungnath Trek">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Weekend Trek</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('tungnath')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Chopta</div>
+                                <h3 class="pkg-ecard-title">Tungnath &amp; Chandrashila Trek</h3>
+                                <p class="pkg-ecard-desc">World's highest Shiva temple trek with a stunning sunrise from
+                                    Chandrashila summit.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Camp
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Guide</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('tungnath')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8. Jim Corbett -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="wildlife" data-pkgid="jimcorbett">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/Wildlife.png" alt="Jim Corbett">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Wildlife</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('jimcorbett')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Jim Corbett</div>
+                                <h3 class="pkg-ecard-title">Jim Corbett Wildlife Package</h3>
+                                <p class="pkg-ecard-desc">Jeep safari, bird watching, Corbett Falls &amp; Garjiya Devi -
+                                    a thrilling jungle escape.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Resort
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Safari</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('jimcorbett')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9. Chopta -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="trek" data-pkgid="chopta">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/chopta.png" alt="Chopta">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Adventure</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('chopta')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Chopta</div>
+                                <h3 class="pkg-ecard-title">Chopta - Tungnath - Chandrashila</h3>
+                                <p class="pkg-ecard-desc">Mini Switzerland of Uttarakhand - meadows, temple trek &amp;
+                                    Deoria Tal in 3 days.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Camp
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Guide</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('chopta')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 10. Auli -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="leisure" data-pkgid="auli">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/anuli skinng.png"
+                                    alt="Auli Skiing">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Snow &amp; Skiing</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('auli')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 03N / 04D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Auli, Joshimath</div>
+                                <h3 class="pkg-ecard-title">Auli Skiing &amp; Himalayan Retreat</h3>
+                                <p class="pkg-ecard-desc">Ropeway, Gurso Bugyal meadows &amp; snow skiing - a
+                                    spectacular high-altitude retreat.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Transport</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('auli')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 11. Lansdowne -->
+                        <div class="pkg-ecard reveal-up" data-pkgfilter="leisure" data-pkgid="lansdowne">
+                            <div class="pkg-ecard-img"><img loading="lazy" src="asset/lansdowne.png" alt="Lansdowne">
+                                <div class="pkg-ecard-overlay">
+                                    <span class="pkg-ecard-cat">Getaway</span>
+                                    <button class="pkg-view-btn" onclick="openPkgPanel('lansdowne')">View Details <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="pkg-ecard-body">
+                                <div class="pkg-ecard-meta"><i class="fa-solid fa-calendar-days"></i> 02N / 03D
+                                    &nbsp;-&nbsp; <i class="fa-solid fa-map-pin"></i> Lansdowne</div>
+                                <h3 class="pkg-ecard-title">Lansdowne Weekend Getaway</h3>
+                                <p class="pkg-ecard-desc">Serene pine forests, Bhulla Tal, Tip N Top &amp; Tarkeshwar
+                                    Temple - a peaceful hill retreat.</p>
+                                <div class="pkg-ecard-footer">
+                                    <div class="pkg-ecard-incl"><i class="fa-solid fa-circle-check"></i> Stay
+                                        &nbsp;&nbsp;<i class="fa-solid fa-circle-check"></i> Meals &nbsp;&nbsp;<i
+                                            class="fa-solid fa-circle-check"></i> Sightseeing</div>
+                                    <button class="pkg-ecard-cta" onclick="openPkgPanel('lansdowne')">Explore <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div><!-- /pkg-cards-grid -->
+
+                    <!-- Enquiry CTA Strip -->
+                    <div class="pkg-bottom-cta reveal-up">
+                        <div>
+                            <h3>Looking for a Custom Package?</h3>
+                            <p>Tell us your dates, group size &amp; preferences - we'll craft the perfect itinerary.</p>
+                        </div>
+                        <div class="pkg-bottom-btns">
+                            <button class="btn btn-primary" onclick="navigateToTab('contact')">Plan My Journey</button>
+                            <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20I%20need%20a%20custom%20package."
+                                target="_blank" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section><!-- /packages -->
+
+        <!-- ====================================================
+         PACKAGE DETAIL PANEL (Full-screen slide-over)
+    ===================================================== -->
+        <div class="pkg-panel-overlay" id="pkgPanelOverlay" onclick="closePkgPanel(event)">
+            <div class="pkg-panel" id="pkgPanel">
+                <button class="pkg-panel-close" onclick="closePkgPanel()"><i class="fa-solid fa-xmark"></i></button>
+                <div class="pkg-panel-scroll" id="pkgPanelContent">
+                    <!-- Injected by JS -->
+                </div>
+                <div class="panel-actions" id="panelActions"><!-- Injected by JS --></div>
+            </div>
+        </div>
+
+
+
+        <!-- ============================
+         CONTACT PAGE
+    ============================= -->
+        <section id="contact" class="tab-content">
+            <div class="inner-page-hero" style="background-image:  url('asset/Contactimg1.png');">
+                <div class="inner-hero-content">
+                    <span class="eyebrow text-gold">Reach Us</span>
+                    <h1>Get In Touch</h1>
+                </div>
+            </div>
+
+            <div class="section-wrapper">
+                <div class="container">
+                    <div class="contact-grid">
+                        <!-- Form -->
+                        <div class="contact-form-col reveal-up">
+                            <span class="eyebrow">Inquiry Form</span>
+                            <h2 class="section-heading">Send An Inquiry</h2>
+                            <p class="mb-30">Our luxury travel concierge will respond within 24 hours.</p>
+                            <form id="inquiryForm" class="luxury-form" novalidate>
+                                <div class="form-group">
+                                    <label for="fullName">Your Full Name *</label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="e.g. Ramesh Sharma"
+                                        required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email" name="email" placeholder="e.g. you@email.com"
+                                            required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number *</label>
+                                        <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX"
+                                            required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceSelect">Select Service / Package</label>
+                                    <select id="serviceSelect" name="serviceSelect">
+                                        <option value="" disabled selected>Choose a curation...</option>
+                                        <option>Destination Weddings</option>
+                                        <option>Tour Packages</option>
+                                        <option>Wellness Retreats</option>
+                                        <option>Adventure Activities</option>
+                                        <option>Rishikesh Retreat Package</option>
+                                        <option>Char Dham Yatra Package</option>
+                                        <option>Luxury Honeymoon Package</option>
+                                        <option>Adventure Weekend Package</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message / Requirements</label>
+                                    <textarea id="message" name="message" rows="5"
+                                        placeholder="Tell us about your preferences, guest count, travel dates..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Send Inquiry <i
+                                        class="fa-solid fa-paper-plane"></i></button>
+                                <div class="form-success" id="formSuccess">
+                                    <i class="fa-solid fa-circle-check"></i> Thank you! Your inquiry has been received.
+                                    Our concierge will contact you shortly.
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Details -->
+                        <div class="contact-details-col reveal-up">
+                            <span class="eyebrow">Contact Details</span>
+                            <h2 class="section-heading">Connect With Us</h2>
+                            <p class="mb-30">Always available to discuss custom luxury curations and journeys.</p>
+
+                            <div class="contact-cards">
+                                <a href="tel:+919058877962" class="contact-card">
+                                    <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+                                    <div class="cc-text"><span>Call Us</span><strong>+91 90588 77962</strong></div>
+                                </a>
+                                <a href="https://wa.me/919058877962" target="_blank" class="contact-card wa-card">
+                                    <div class="cc-icon green"><i class="fa-brands fa-whatsapp"></i></div>
+                                    <div class="cc-text"><span>WhatsApp</span><strong>Start a Conversation</strong>
+                                    </div>
+                                </a>
+                                <a href="mailto:reevaltrails@gmail.com" class="contact-card">
+                                    <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+                                    <div class="cc-text"><span>Email</span><strong>reevaltrails@gmail.com</strong></div>
+                                </a>
+                                <a href="https://instagram.com/reevahtrails" target="_blank" class="contact-card">
+                                    <div class="cc-icon insta"><i class="fa-brands fa-instagram"></i></div>
+                                    <div class="cc-text"><span>Instagram</span><strong>@reevahtrails</strong></div>
+                                </a>
+                            </div>
+
+                            <!-- Decorative map placeholder -->
+                            <div class="map-placeholder">
+                                <div class="map-dot-grid"></div>
+                                <div class="map-pin-card">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Jain Market, near Ambedkar Chowk, Rishikesh</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /contact -->
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <a class="logo-area text-white" href="#home" onclick="navigateToTab('home'); return false;"
+                        style="margin-bottom: 20px;">
+                        <div class="brand-text">
+                            <span class="brand-title" style="color: var(--white); font-size: 1.15rem;"><strong>REEVAH
+                                    TRAILS</strong></span>
+                            <span class="brand-tagline">Journeys through Uttarakhand</span>
+                        </div>
+                    </a>
+                    <p>Journeys Through the Soul of Uttarakhand.<br>Where Every Journey Becomes a Celebration.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/reevahtrails" target="_blank" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/919058877962" target="_blank" aria-label="WhatsApp"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:reevaltrails@gmail.com" aria-label="Email"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#home" onclick="navigateToTab('home');     return false;">Home</a></li>
+                        <li><a href="#about" onclick="navigateToTab('about');    return false;">About Us</a></li>
+                        <li><a href="#services" onclick="navigateToTab('services'); return false;">Services</a></li>
+                        <li><a href="#gallery" onclick="navigateToTab('gallery');  return false;">Gallery</a></li>
+                        <li><a href="#packages" onclick="navigateToTab('packages'); return false;">Packages</a></li>
+                        <li><a href="#contact" onclick="navigateToTab('contact');  return false;">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h5>Services</h5>
+                    <ul>
+                        <li><a href="#services" onclick="navigateToTab('services'); return false;">Destination
+                                Weddings</a></li>
+                        <li><a href="#services" onclick="navigateToTab('services'); return false;">Tour Packages</a>
+                        </li>
+                        <li><a href="#services" onclick="navigateToTab('services'); return false;">Wellness Retreats</a>
+                        </li>
+                        <li><a href="#services" onclick="navigateToTab('services'); return false;">Adventure
+                                Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-info">
+                    <h5>Contact</h5>
+                    <p><i class="fa-solid fa-phone"></i> +91 90588 77962</p>
+                    <p><i class="fa-solid fa-envelope"></i> reevaltrails@gmail.com</p>
+                    <p><i class="fa-brands fa-instagram"></i> @reevahtrails</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Jain Market, near Ambedkar Chowk, Rishikesh</p>
+
+                    <a href="https://wa.me/919058877962" class="footer-wa-btn" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+
+                    <div class="footer-newsletter">
+                        <h5>Newsletter</h5>
+                        <p class="newsletter-desc">Subscribe to receive exclusive luxury travel offers.</p>
+                        <form class="footer-newsletter-form"
+                            onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                            <input type="email" placeholder="Your Email" required class="newsletter-input">
+                            <button type="submit" class="newsletter-btn"><i
+                                    class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; <span id="copyrightYear">2026</span> Reevah Trails. All Rights Reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Service</a>
+                    <span>|</span>
+                    <a href="#">Cookies Policy</a>
+                </div>
+                <p>Designed &amp; Developed by <a href="https://hiverift.com" target="_blank"
+                        style="color: var(--gold); text-decoration: none; font-weight: 500;">Hiverift Software Pvt.
+                        Ltd.</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/919058877962?text=Hi%20Reevah%20Trails!%20I%20am%20interested%20in%20planning%20a%20luxury%20journey."
+        target="_blank" class="float-wa" id="floatWA" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="float-wa-label">Chat on WhatsApp</span>
+    </a>
+
+    <!-- ===== ENQUIRY MODAL ===== -->
+    <div class="modal-overlay" id="enquiryModal" role="dialog" aria-modal="true">
+        <div class="modal-panel">
+            <button class="modal-x" onclick="closeEnquiryModal()" aria-label="Close">&times;</button>
+            <div class="modal-logo">REEVAH TRAILS</div>
+            <h3 class="modal-title">Request a Custom Curation</h3>
+            <p class="modal-sub">Our concierge will design your perfect itinerary.</p>
+            <form id="modalForm" class="luxury-form" novalidate>
+                <div class="form-group">
+                    <label for="mName">Full Name *</label>
+                    <input type="text" id="mName" name="mName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="mEmail">Email Address *</label>
+                    <input type="email" id="mEmail" name="mEmail" placeholder="you@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mPhone">Phone Number *</label>
+                    <input type="tel" id="mPhone" name="mPhone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="mService">Choose Service</label>
+                    <select id="mService" name="mService">
+                        <option value="" disabled selected>Select...</option>
+                        <option>Destination Weddings</option>
+                        <option>Tour Packages</option>
+                        <option>Wellness Retreats</option>
+                        <option>Adventure Activities</option>
+                        <option>Rishikesh Retreat Package</option>
+                        <option>Char Dham Yatra Package</option>
+                        <option>Luxury Honeymoon Package</option>
+                        <option>Adventure Weekend Package</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <button class="lightbox-x" onclick="closeLightboxModal()" aria-label="Close">&times;</button>
+        <div class="lightbox-inner">
+            <img loading="lazy" id="lbImg" src="" alt="">
+            <p id="lbCaption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- ===== COOKIE BANNER ===== -->
+    <div class="cookie-bar" id="cookieBar">
+        <p>Reevah Trails uses cookies to offer you a personalized luxury experience. <a href="#">Learn more</a></p>
+        <div class="cookie-actions">
+            <button class="btn btn-gold btn-sm" id="acceptCookies">Accept</button>
+            <button class="cookie-decline" id="declineCookies">Decline</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const lightbox = document.getElementById("lightbox");
+            const lbImg = document.getElementById("lbImg");
+            const lbCaption = document.getElementById("lbCaption");
+
+            if (lightbox && !document.getElementById("lbPrev")) {
+                const inner = lightbox.querySelector(".lightbox-inner");
+
+                const prevBtn = document.createElement("button");
+                prevBtn.id = "lbPrev";
+                prevBtn.className = "lb-nav lb-prev";
+                prevBtn.innerHTML = '<i class="fa-solid fa-chevron-left"></i>';
+                prevBtn.setAttribute("aria-label", "Previous image");
+
+                const nextBtn = document.createElement("button");
+                nextBtn.id = "lbNext";
+                nextBtn.className = "lb-nav lb-next";
+                nextBtn.innerHTML = '<i class="fa-solid fa-chevron-right"></i>';
+                nextBtn.setAttribute("aria-label", "Next image");
+
+                const counter = document.createElement("div");
+                counter.id = "lbCounter";
+                counter.className = "lb-counter";
+
+                lightbox.appendChild(prevBtn);
+                lightbox.appendChild(nextBtn);
+                inner.insertBefore(counter, inner.firstChild);
+
+                let currentItems = [];
+                let currentIndex = 0;
+
+                function updateLightboxState() {
+                    if (currentItems.length > 0) {
+                        const targetItem = currentItems[currentIndex];
+                        const imgEl = targetItem.querySelector("img");
+                        lbImg.src = imgEl.src;
+                        lbImg.alt = imgEl.alt;
+                        lbCaption.textContent = imgEl.alt;
+                        counter.textContent = `${currentIndex + 1} / ${currentItems.length}`;
+                    }
+                }
+
+                window.openLightbox = function (el) {
+                    const filterBtn = document.querySelector(".filter-btn.active");
+                    const activeFilter = filterBtn ? filterBtn.dataset.filter : "all";
+
+                    currentItems = Array.from(document.querySelectorAll(".gal-item")).filter(item => {
+                        return activeFilter === "all" || item.dataset.cat === activeFilter;
+                    });
+
+                    currentIndex = currentItems.indexOf(el);
+                    if (currentIndex === -1) currentIndex = 0;
+
+                    updateLightboxState();
+                    lightbox.classList.add("open");
+                    document.body.style.overflow = "hidden";
+                };
+
+                prevBtn.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    if (currentItems.length > 0) {
+                        currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
+                        updateLightboxState();
+                    }
+                });
+
+                nextBtn.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    if (currentItems.length > 0) {
+                        currentIndex = (currentIndex + 1) % currentItems.length;
+                        updateLightboxState();
+                    }
+                });
+
+                document.addEventListener("keydown", (e) => {
+                    if (!lightbox.classList.contains("open")) return;
+                    if (e.key === "ArrowLeft") {
+                        prevBtn.click();
+                    } else if (e.key === "ArrowRight") {
+                        nextBtn.click();
+                    }
+                });
+            }
+            // Dynamic copyright year
+            const yearEl = document.getElementById("copyrightYear");
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // Gallery filter button accessibility
+            const filterBtns = document.querySelectorAll(".filter-btn");
+            filterBtns.forEach(btn => {
+                btn.setAttribute("aria-pressed", btn.classList.contains("active") ? "true" : "false");
+                btn.addEventListener("click", () => {
+                    filterBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
+                    btn.setAttribute("aria-pressed", "true");
+                });
+            });
+
+            // Accessibility focus trapping for enquiry modal
+            const originalOpenEnquiryModal = window.openEnquiryModal;
+            const originalCloseEnquiryModal = window.closeEnquiryModal;
+            let lastFocusedElement = null;
+
+            window.openEnquiryModal = function (service = "") {
+                lastFocusedElement = document.activeElement;
+                if (typeof originalOpenEnquiryModal === "function") {
+                    originalOpenEnquiryModal(service);
+                }
+                const firstInput = document.getElementById("mName");
+                if (firstInput) {
+                    setTimeout(() => firstInput.focus(), 150);
+                }
+            };
+
+            window.closeEnquiryModal = function () {
+                if (typeof originalCloseEnquiryModal === "function") {
+                    originalCloseEnquiryModal();
+                }
+                if (lastFocusedElement) {
+                    setTimeout(() => lastFocusedElement.focus(), 150);
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>
